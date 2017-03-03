@@ -1,36 +1,29 @@
-## Welcome to the hr-navigation-responsive-menu wiki!
+# HR Navigation Responsive Menu [v1.4]
 
-**HR Navigation Responsive Menu** for all type of Web Applications, NATIVE Mobile App with very less code and easy to implement with all possible options.
+HR Navigation Responsive Menu for all type of Web Applications with very less code and easy to implement with all possible options.
 
 ####Features
->Responsive
-
->Handle Events with 2 option (Click and Mouseover)
-
->All Major Browser Compatible
-
->Open with Left side and Top Side
-
->Multilple open menu option (Open one at a time or multiple)
-
->Equal width of list Item on Desktop
-
->Custom Speed Option
-
->Lightweight js only (3 kb)
-
+* Responsive all devices support
+* Handle events with two options (click and mouseover)
+* All major browsers compatible
+* Toggle from left side and top side
+* Multilple open menu option (open one at a time or multiple)
+* Equal width of menu list on desktop
+* Custom speed option
+* LESS compatible
+* Lightweight js only (2 kb)
 
 ##Documentation
 
 ###HTML
 
-######Include these files on <head>
+###### Required Files <head>
 ```html
-<link rel="stylesheet" href="hr.nav.res.menu.css">
+<link rel="stylesheet" href="hr.nav.res.menu.min.css">
 <script src="1.11.2.jquery.min.js"> </script>
-<script src="hr.nav.res.menu.js"> </script>
+<script src="hr.nav.res.menu.min.js"> </script>
 ```
-###### add these ul structures
+###### HTML
 ```html
 <nav class="hr-nav-wrapper">
 		<div class="navigation hr-navigation">
@@ -54,7 +47,21 @@
 	});
 ```
 
-###### Author
-About Author : [Md Hidaytullah Rahmani](http://www.webtechpie.com)
+[Checkout Demo ](https://hidaytrahman.github.io/hr-navigation-responsive-menu/)
 
-###### if you've any more idea please share me on hidaytrahman@gmail.com :)
+###### Author
+<img src="https://i.stack.imgur.com/Ypp7a.jpg" width="100">
+###### if you've any more idea or suggestions please share me on :point_right: [hidaytrahman@gmail.com](mailto:hidaytrahman@gmail.com)
+
+#### If you like my work [buy me a cup of coffee](https://www.paypal.me/hidaytrahman/3) to show support :blush:
+
+----------------------------------------------------
+### Logs (v1.4)
+#### What's New
+###### LESS Compatibility
+###### UI Changes
+--------------------------
+#####  Multiple option Added **(v1.2)**
+###### _Added minified css and js_
+###### _Multiple Expand Menu_
+###### _Single Expend Menu_
